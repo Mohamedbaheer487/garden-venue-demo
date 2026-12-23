@@ -1,0 +1,13 @@
+/* The Garden - lawn green, blush flowers, evening ivory */
+:root{--scheme:light;--bg:#f7f6ee;--bg2:#e8ecdd;--card:#fffefa;--line:rgba(30,56,40,.13);--line2:rgba(30,56,40,.28);--tx:#1c3326;--tx2:#44594c;--mut:#718075;--acc:#b2596a;--acc2:#b2596a;--accTx:#fff;--btn:#23472f;--in:#fff;--glow:rgba(226,160,170,.18);--disp:'Gilda Display',serif;--dispAr:'Markazi Text',serif;--dispW:400;--r:8px;--rb:99px;--bqShade:rgba(10,24,14,.5)}
+html[lang=en] h1,html[lang=en] h2{letter-spacing:-.03em;line-height:1.02}html[lang=ar]{--dispW:500}html[lang=ar] h1{font-size:clamp(50px,7vw,104px)}html[lang=ar] h2{font-size:clamp(36px,4.6vw,66px)!important;line-height:1.15}
+.hero.cine em,.hero.cine .kick,.hero.cine .stats b{color:#f6c9c9}
+.marquee{background:#23472f;border:0}.mq div{color:#f3d3d0;font-family:var(--disp);font-size:19px;text-transform:none;letter-spacing:0}html[lang=ar] .mq div{font-family:var(--dispAr);font-size:23px}
+.foot{background:#1c3326;color:#f7f6ee}.foot .brand small,.foot .soc,.foot .call{color:#f3c9c9}.demo{color:#93a698}
+.gv-s{aspect-ratio:1.32;width:min(100%,1120px);margin:0 auto;container-type:inline-size}
+.gv-p{position:absolute;left:0;right:0;top:49%;height:30%;perspective:70cqw;perspective-origin:50% -40%;mix-blend-mode:multiply;display:grid;place-items:center}
+.gv-p b{display:block;white-space:nowrap;font-weight:400;font-size:20cqw;line-height:1;transform:rotateX(62deg);opacity:.93;transition:color .4s}.gv-p .f-script{font-family:'Monsieur La Doulaise',cursive;font-size:19cqw}.gv-p .f-classic{font-family:'Gilda Display',serif;letter-spacing:.04em}.gv-p .f-kufi{font-family:'Reem Kufi',sans-serif;font-size:19cqw}
+.gv-n{position:absolute;inset:0;opacity:0;transition:opacity 1.1s;pointer-events:none;background:radial-gradient(ellipse 60% 34% at 50% 60%,rgba(255,196,120,.42),transparent 70%),radial-gradient(ellipse 22% 26% at 50% 28%,rgba(255,170,190,.35),transparent 75%);mix-blend-mode:screen}
+.gv-s:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b1436 0%,#1c2350 34%,#3b2f4e 60%,#4a3a40 100%);mix-blend-mode:multiply;opacity:0;transition:opacity 1.1s;pointer-events:none}.gv-s.eve:after{opacity:.93}.gv-s.eve .gv-n{opacity:1;z-index:2}
+.gv-g{margin-top:20px}
+@media (max-width:600px){.gv-s{margin:0 -18px;width:auto;border-radius:0}}
